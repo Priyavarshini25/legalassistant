@@ -1,0 +1,143 @@
+/* globals.css
+   ==========
+   CSS custom properties for light/dark theme switching.
+   All component styles reference these variables.
+   Keyframe animations referenced by inline JS style objects.
+*/
+
+:root {
+  --font-mono: 'IBM Plex Mono', 'Fira Code', monospace;
+  --font-serif: 'Crimson Pro', 'Georgia', serif;
+  --font-sans: 'DM Sans', 'Segoe UI', sans-serif;
+
+  /* Light theme */
+  --bg-page:        #F5F3EE;
+  --bg-surface:     #FFFFFF;
+  --bg-sidebar:     #EFEDE8;
+  --bg-elevated:    #FFFFFF;
+  --bg-hover:       #E8E5DF;
+  --bg-active:      #E0DDD6;
+  --bg-input:       #FFFFFF;
+  --bg-code:        #F0EDE8;
+
+  --text-primary:   #1A1814;
+  --text-secondary: #4A4640;
+  --text-muted:     #8A8680;
+  --text-faint:     #B0ADA8;
+
+  --accent:         #8B5E3C;
+  --accent-light:   rgba(139, 94, 60, 0.12);
+  --accent-border:  rgba(139, 94, 60, 0.30);
+
+  --border:         rgba(26, 24, 20, 0.10);
+  --border-strong:  rgba(26, 24, 20, 0.18);
+
+  --success:        #2D7A4F;
+  --success-bg:     rgba(45, 122, 79, 0.10);
+  --warning:        #B8860B;
+  --warning-bg:     rgba(184, 134, 11, 0.10);
+  --error:          #B03030;
+  --error-bg:       rgba(176, 48, 48, 0.10);
+  --info:           #2A5F8F;
+  --info-bg:        rgba(42, 95, 143, 0.10);
+
+  --shadow-sm:      0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md:      0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg:      0 8px 24px rgba(0,0,0,0.10);
+  --radius-sm:      6px;
+  --radius-md:      10px;
+  --radius-lg:      14px;
+}
+
+[data-theme="dark"] {
+  --bg-page:        #0E0D0B;
+  --bg-surface:     #161412;
+  --bg-sidebar:     #111009;
+  --bg-elevated:    #1C1A17;
+  --bg-hover:       #222018;
+  --bg-active:      #2A271F;
+  --bg-input:       #1A1814;
+  --bg-code:        #1A1814;
+
+  --text-primary:   #EDE8E0;
+  --text-secondary: #ADA89E;
+  --text-muted:     #6E6A62;
+  --text-faint:     #3E3A32;
+
+  --accent:         #D4A853;
+  --accent-light:   rgba(212, 168, 83, 0.10);
+  --accent-border:  rgba(212, 168, 83, 0.28);
+
+  --border:         rgba(255, 255, 255, 0.07);
+  --border-strong:  rgba(255, 255, 255, 0.14);
+
+  --success:        #2ECC71;
+  --success-bg:     rgba(46, 204, 113, 0.10);
+  --warning:        #E8943A;
+  --warning-bg:     rgba(232, 148, 58, 0.10);
+  --error:          #E74C3C;
+  --error-bg:       rgba(231, 76, 60, 0.10);
+  --info:           #4A90D9;
+  --info-bg:        rgba(74, 144, 217, 0.10);
+
+  --shadow-sm:      0 1px 3px rgba(0,0,0,0.30);
+  --shadow-md:      0 4px 12px rgba(0,0,0,0.40);
+  --shadow-lg:      0 8px 24px rgba(0,0,0,0.50);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-4px); }
+}
+
+@keyframes shimmer {
+  from { background-position: -400px 0; }
+  to   { background-position: 400px 0; }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }

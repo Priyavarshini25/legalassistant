@@ -1,0 +1,42 @@
+{
+  "statutory_laws": {
+    "Employees_Provident_Fund_EPFO": {
+      "applicability_employee_count_threshold": 20,
+      "wage_ceiling_inr": 15000,
+      "employee_contribution_percentage": 12.0,
+      "employer_contribution_percentage": 12.0,
+      "monthly_filing_deadline": "15th of the following month",
+      "purpose": "Mandatory retirement savings scheme."
+    },
+    "Employees_State_Insurance_ESIC": {
+      "applicability_employee_count_threshold": 10,
+      "wage_ceiling_inr": 21000,
+      "employee_contribution_percentage": 0.75,
+      "employer_contribution_percentage": 3.25,
+      "monthly_filing_deadline": "15th of the following month",
+      "purpose": "Mandatory health insurance and medical benefits."
+    },
+    "Payment_of_Gratuity_Act": {
+      "applicability_employee_count_threshold": 10,
+      "minimum_continuous_service_years": 5,
+      "tax_free_limit_inr": 2000000,
+      "calculation_formula": "(15 / 26) * last_drawn_basic_salary * years_of_service",
+      "purpose": "Lump sum payout to employees upon resignation, retirement, or death after 5 years of service."
+    },
+    "Payment_of_Bonus_Act": {
+      "applicability_employee_count_threshold": 20,
+      "wage_eligibility_ceiling_inr": 21000,
+      "minimum_statutory_bonus_percentage": 8.33,
+      "maximum_statutory_bonus_percentage": 20.0,
+      "annual_filing_deadline": "Within 8 months of the close of the accounting year",
+      "purpose": "Mandatory annual profit-sharing bonus."
+    },
+    "Maternity_Benefit_Act": {
+      "applicability_employee_count_threshold": 10,
+      "minimum_past_working_days_required": 80,
+      "paid_leave_weeks_first_two_children": 26,
+      "paid_leave_weeks_subsequent_children": 12,
+      "purpose": "Mandatory paid leave and job protection for expecting mothers."
+    }
+  }
+}

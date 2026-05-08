@@ -1,0 +1,125 @@
+[
+  {
+    "code_name": "The Code on Wages, 2019",
+    "repealed_acts": [
+      "The Payment of Wages Act, 1936 (4 of 1936)",
+      "The Minimum Wages Act, 1948 (11 of 1948)",
+      "The Payment of Bonus Act, 1965 (21 of 1965)",
+      "The Equal Remuneration Act, 1976 (25 of 1976)"
+    ],
+    "raw_repeal_text": "The Payment of Wages Act, 1936 (4 of 1936), the Minimum Wages Act, 1948 (11 of 1948), the Payment of Bonus Act, 1965 (21 of 1965) and the Equal Remuneration Act, 1976 (25 of 1976) are hereby repealed. Notwithstanding such repeal, anything done or any action taken under the enactments so repealed including any notification, nomination, appointment, order or direction made there under or any amount of wages provided in any provision of such enactments for any purpose shall be deemed to have been done or taken or provided for such purpose under the corresponding provisions of this Code and shall be in force to the extent they are not contrary to the provisions of this Code till they are repealed under the corresponding provisions of this Code or by the notification to that effect by the Central Government. Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 (10 of 1897) shall apply to the repeal of such enactments.",
+    "transitional_rules": {
+      "general_actions_saved": true,
+      "exemptions_continued": false,
+      "special_exceptions": []
+    },
+    "past_liabilities_saved": true
+  },
+  {
+    "code_name": "The Code on Social Security, 2020",
+    "repealed_acts": [
+      "The Employee's Compensation Act, 1923 (8 of 1923)",
+      "The Employees' State Insurance Act, 1948 (34 of 1948)",
+      "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952)",
+      "The Employment Exchanges (Compulsory Notification of Vacancies) Act, 1959 (31 of 1959)",
+      "The Maternity Benefit Act, 1961 (53 of 1961)",
+      "The Payment of Gratuity Act, 1972 (39 of 1972)",
+      "The Cine-Workers Welfare Fund Act, 1981 (33 of 1981)",
+      "The Building and Other Construction Workers' Welfare Cess Act, 1996 (28 of 1996)",
+      "The Unorganised Workers' Social Security Act, 2008 (33 of 2008)"
+    ],
+    "raw_repeal_text": "164. Repeal and savings.—(1) The following enactments are hereby repealed: The Employee's Compensation Act, 1923; The Employees' State Insurance Act, 1948; The Employees' Provident Funds and Miscellaneous Provisions Act, 1952; The Employment Exchanges (Compulsory Notification of Vacancies) Act, 1959; The Maternity Benefit Act, 1961; The Payment of Gratuity Act, 1972; The Cine-Workers Welfare Fund Act, 1981; The Building and Other Construction Workers' Welfare Cess Act, 1996; The Unorganised Workers' Social Security Act, 2008. (2) Notwithstanding such repeal, anything done or any action taken under the enactments so repealed including any rule, regulation, notification (including the notifications issued by the States), scheme, appointment, order or direction made thereunder or any benefit provided or given under any provision of such enactments, rules, regulations, notifications or schemes made thereunder for any purpose shall be deemed to have been done or taken or provided for such purpose under the corresponding provisions of this Code. (3) Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 shall apply to the repeal of such enactments.",
+    "transitional_rules": {
+      "general_actions_saved": true,
+      "exemptions_continued": true,
+      "special_exceptions": [
+        {
+          "scheme_name": "Employees' Provident Funds Scheme, 1952",
+          "parent_act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952)",
+          "condition": "Remains in force for a period of ONE YEAR from the date of commencement of the Code on Social Security, 2020, to the extent it is not inconsistent with the Code.",
+          "survival_period_years": 1
+        },
+        {
+          "scheme_name": "Employees' Deposit Linked Insurance Scheme, 1976",
+          "parent_act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952)",
+          "condition": "Remains in force for a period of ONE YEAR from the date of commencement of the Code on Social Security, 2020, to the extent it is not inconsistent with the Code.",
+          "survival_period_years": 1
+        },
+        {
+          "scheme_name": "Employees' Pension Scheme, 1995",
+          "parent_act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952)",
+          "condition": "Remains in force for a period of ONE YEAR from the date of commencement of the Code on Social Security, 2020, to the extent it is not inconsistent with the Code.",
+          "survival_period_years": 1
+        },
+        {
+          "scheme_name": "Tribunal (Procedure) Rules, 1997",
+          "parent_act": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (19 of 1952)",
+          "condition": "Remains in force for a period of ONE YEAR from the date of commencement of the Code on Social Security, 2020, to the extent it is not inconsistent with the Code.",
+          "survival_period_years": 1
+        },
+        {
+          "scheme_name": "Rules, Regulations and Schemes under ESI Act, 1948",
+          "parent_act": "Employees' State Insurance Act, 1948 (34 of 1948)",
+          "condition": "Remains in force for a period of ONE YEAR from the date of commencement of the Code on Social Security, 2020, to the extent they are not inconsistent with the Code.",
+          "survival_period_years": 1
+        }
+      ]
+    },
+    "past_liabilities_saved": true
+  },
+  {
+    "code_name": "The Industrial Relations Code, 2020",
+    "repealed_acts": [
+      "The Trade Unions Act, 1926 (16 of 1926)",
+      "The Industrial Employment (Standing Orders) Act, 1946 (20 of 1946)",
+      "The Industrial Disputes Act, 1947 (14 of 1947)"
+    ],
+    "raw_repeal_text": "In the notification issued under sub-section (3) of section 1 for the commencement of any provision of this Code, the Central Government may specify that the provisions of the Trade Unions Act, 1926; the Industrial Employment (Standing Orders) Act, 1946; and the Industrial Disputes Act, 1947, shall stand repealed with effect from the date appointed in the notification in this behalf and the remaining provisions of the enactments referred to shall remain in force till they are repealed by like notifications in the like manner. Notwithstanding such repeal, anything done or any action taken under the provisions of the enactments so repealed including any rule, regulation, notification, nomination, appointment, order or direction made thereunder shall be deemed to have been done or taken under the corresponding provisions of this Code and shall be in force to the extent they are not contrary to the provisions of this Code. Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 shall apply to the repeal of such enactments.",
+    "transitional_rules": {
+      "general_actions_saved": true,
+      "exemptions_continued": false,
+      "special_exceptions": [
+        {
+          "scheme_name": "Phased Repeal Mechanism",
+          "parent_act": "Trade Unions Act, 1926 / Industrial Employment (Standing Orders) Act, 1946 / Industrial Disputes Act, 1947",
+          "condition": "Unlike other Codes, repeal is NOT automatic on commencement. The Central Government must issue SEPARATE notifications for each provision or Act it wishes to repeal. Remaining provisions of old Acts stay in force until individually repealed by such notifications.",
+          "survival_period_years": null
+        }
+      ]
+    },
+    "past_liabilities_saved": true
+  },
+  
+  {
+    "code_name": "The Occupational Safety, Health and Working Conditions Code, 2020",
+    "repealed_acts": [
+      "The Factories Act, 1948 (63 of 1948)",
+      "The Plantations Labour Act, 1951 (69 of 1951)",
+      "The Mines Act, 1952 (35 of 1952)",
+      "The Working Journalists and other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955 (45 of 1955)",
+      "The Working Journalists (Fixation of Rates of Wages) Act, 1958 (29 of 1958)",
+      "The Motor Transport Workers Act, 1961 (27 of 1961)",
+      "The Beedi and Cigar Workers (Conditions of Employment) Act, 1966 (32 of 1966)",
+      "The Contract Labour (Regulation and Abolition) Act, 1970 (37 of 1970)",
+      "The Sales Promotion Employees (Conditions of Service) Act, 1976 (11 of 1976)",
+      "The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979 (30 of 1979)",
+      "The Cine-Workers and Cinema Theatre Workers (Regulation of Employment) Act, 1981 (50 of 1981)",
+      "The Dock Workers (Safety, Health and Welfare) Act, 1986 (54 of 1986)",
+      "The Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996 (27 of 1996)"
+    ],
+    "raw_repeal_text": "Savings.—(1) The following enactments shall stand repealed on and from the dates the notification referred to in sub-section (2) of section 1 is issued: The Factories Act, 1948; The Plantations Labour Act, 1951; The Mines Act, 1952; The Working Journalists and other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955; The Working Journalists (Fixation of Rates of Wages) Act, 1958; The Motor Transport Workers Act, 1961; The Beedi and Cigar Workers (Conditions of Employment) Act, 1966; The Contract Labour (Regulation and Abolition) Act, 1970; The Sales Promotion Employees (Conditions of Service) Act, 1976; The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979; The Cine-Workers and Cinema Theatre Workers (Regulation of Employment) Act, 1981; The Dock Workers (Safety, Health and Welfare) Act, 1986; The Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996. (2) Every Chief Inspector, Additional Chief Inspector, Joint Chief Inspector, Deputy Chief Inspector, Inspector and every other officer appointed under any repealed enactment shall be deemed to have been appointed under this Code. (3) Notwithstanding repeal, anything done or any action taken under the enactments so repealed (including any rule, regulation, bye-laws, notification, nomination, appointment, order or direction made thereunder) shall be deemed to have been done or taken under the corresponding provisions of this Code and shall remain in force to the extent they are not contrary to the provisions of this Code. (4) Without prejudice to the provisions of sub-section (2), provisions of section 6 of the General Clauses Act, 1897 shall apply to the repeal of such enactments.",
+    "transitional_rules": {
+      "general_actions_saved": true,
+      "exemptions_continued": false,
+      "special_exceptions": [
+        {
+          "scheme_name": "Deemed Appointment of Inspectors",
+          "parent_act": "All 13 repealed Acts",
+          "condition": "Every Chief Inspector, Additional Chief Inspector, Joint Chief Inspector, Deputy Chief Inspector, Inspector and every other officer appointed under any of the repealed enactments shall be deemed to have been appointed under the OSH Code. No fresh appointment orders are required for existing enforcement personnel.",
+          "survival_period_years": null
+        }
+      ]
+    },
+    "past_liabilities_saved": true
+  }
+]

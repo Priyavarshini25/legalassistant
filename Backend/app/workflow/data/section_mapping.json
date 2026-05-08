@@ -1,0 +1,582 @@
+{
+  "Equal Remuneration Act, 1976": [
+    {
+      "old_section": "Section 2(i)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(z)",
+      "description": "Definition of 'worker'"
+    },
+    {
+      "old_section": "Section 2(h)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(v)",
+      "description": "Definition of 'same work or work of a similar nature'"
+    },
+    {
+      "old_section": "Section 4 and 5",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 3",
+      "description": "Prohibition of discrimination on ground of gender"
+    },
+    {
+      "old_section": "Section 7(1)(3)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 4",
+      "description": "Authority to decide whether a work is same or similar nature"
+    }
+  ],
+  "Minimum Wages Act, 1948": [
+    {
+      "old_section": "Section 2(a) and 2(bb)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Nil",
+      "description": "No definition of adolescent or child"
+    },
+    {
+      "old_section": "Section 2(d)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Nil",
+      "description": "Definition of cost of living index"
+    },
+    {
+      "old_section": "Section 2(i)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(k)",
+      "description": "Definition of Employee"
+    },
+    {
+      "old_section": "Section 2(e)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(l)",
+      "description": "Definition of Employer"
+    },
+    {
+      "old_section": "Section 19",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(r) and 51",
+      "description": "Inspector-cum-Facilitator appointed under section 51(1) of Code on Wages"
+    },
+    {
+      "old_section": "Section 2(h)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(y)",
+      "description": "Definition of 'wages'"
+    },
+    {
+      "old_section": "Section 3",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 6",
+      "description": "Fixation of Minimum Wages"
+    },
+    {
+      "old_section": "Section 4",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 7",
+      "description": "Components of minimum wages"
+    },
+    {
+      "old_section": "Section 5",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 8",
+      "description": "Procedure for fixing and revising minimum wages"
+    },
+    {
+      "old_section": "Section 10",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 10",
+      "description": "Wages of employee who works for less than normal working day"
+    },
+    {
+      "old_section": "Section 16",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 11",
+      "description": "Wages for two or more classes of work"
+    },
+    {
+      "old_section": "Section 17",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 12",
+      "description": "Minimum time rate wages for piece work"
+    },
+    {
+      "old_section": "Section 13",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 13",
+      "description": "Fixing hours of work for normal working day"
+    },
+    {
+      "old_section": "Section 14",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 14",
+      "description": "Wages for overtime work"
+    },
+    {
+      "old_section": "Section 23",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 60",
+      "description": "Contracting out prohibited"
+    }
+  ],
+  "Payment of Wages Act, 1936": [
+    {
+      "old_section": "Section 2(ib)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(l)",
+      "description": "Definition of Employer"
+    },
+    {
+      "old_section": "Section 1(4) and 2(ii)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(m)",
+      "description": "New Definition of 'establishment'"
+    },
+    {
+      "old_section": "Section 14",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(r) and 51",
+      "description": "Inspector-cum-Facilitator appointed under section 51(1) of Code on Wages"
+    },
+    {
+      "old_section": "Section 2(vi)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(y)",
+      "description": "Definition of 'Wages'"
+    },
+    {
+      "old_section": "Section 6",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 15",
+      "description": "Mode of payment of wages"
+    },
+    {
+      "old_section": "Section 4",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 16",
+      "description": "Wage period shall not exceed one month"
+    },
+    {
+      "old_section": "Section 5",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 17",
+      "description": "Time limit for payment of wages"
+    },
+    {
+      "old_section": "Section 7",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 18",
+      "description": "Deductions which may be made from wages"
+    },
+    {
+      "old_section": "Section 8",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 19",
+      "description": "Imposition of Fine on employees"
+    },
+    {
+      "old_section": "Section 9",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 20",
+      "description": "Deduction for absence from duty"
+    },
+    {
+      "old_section": "Section 10",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 21",
+      "description": "Deductions for damage or loss"
+    },
+    {
+      "old_section": "Section 11",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 22",
+      "description": "Deductions for services rendered by employer to employee (like accommodation, amenities)"
+    },
+    {
+      "old_section": "Section 23",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 60",
+      "description": "Contracting out not permitted"
+    }
+  ],
+  "Payment of Bonus Act, 1965": [
+    {
+      "old_section": "Section 2(1)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(a)",
+      "description": "Accounting year"
+    },
+    {
+      "old_section": "Section 2(3)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(c)",
+      "description": "Definition of Agricultural income-tax law"
+    },
+    {
+      "old_section": "Section 2(12)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(j)",
+      "description": "Definition of Direct Tax"
+    },
+    {
+      "old_section": "Section 2(13)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(k)",
+      "description": "Definition of 'employee'"
+    },
+    {
+      "old_section": "Section 2(14)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(l)",
+      "description": "Definition of 'employer'"
+    },
+    {
+      "old_section": "Section 1(3) and 2(15)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(m)",
+      "description": "Definition of 'establishment'"
+    },
+    {
+      "old_section": "Section 27",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(r) and 51",
+      "description": "Inspector-cum-Facilitator appointed under section 51(1) of Code on Wages"
+    },
+    {
+      "old_section": "Section 2(21)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 2(y)",
+      "description": "Wages"
+    },
+    {
+      "old_section": "Section 8, 10, 11 and 16",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 26",
+      "description": "Eligibility for bonus"
+    },
+    {
+      "old_section": "Section 13",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 27",
+      "description": "Proportionate reduction in bonus in certain case"
+    },
+    {
+      "old_section": "Section 14",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 28",
+      "description": "Computation of number of working days"
+    },
+    {
+      "old_section": "Section 9",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 29",
+      "description": "Disqualification for bonus"
+    },
+    {
+      "old_section": "Section 3",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 30",
+      "description": "Establishments to include departments, undertakings and branches"
+    },
+    {
+      "old_section": "Section 2(4)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 31",
+      "description": "Payment of bonus out of allocable surplus"
+    },
+    {
+      "old_section": "Section 4 read with First and Second Schedule",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 32",
+      "description": "Computation of gross profits"
+    },
+    {
+      "old_section": "Section 5",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 33",
+      "description": "Computation of available surplus"
+    },
+    {
+      "old_section": "Section 6",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 34",
+      "description": "Sums deductible from gross profits"
+    },
+    {
+      "old_section": "Section 7",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 35",
+      "description": "Calculation of direct tax payable by employer"
+    },
+    {
+      "old_section": "Section 15 read with Fourth Schedule",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 36",
+      "description": "Set on and set off of allocable surplus"
+    },
+    {
+      "old_section": "Section 17",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 37",
+      "description": "Adjustment of customary or interim bonus against bonus payable under Code on Wages"
+    },
+    {
+      "old_section": "Section 18",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 38",
+      "description": "Deduction of certain amounts from bonus payable"
+    },
+    {
+      "old_section": "Section 19",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 39",
+      "description": "Time limit for payment of bonus"
+    },
+    {
+      "old_section": "Section 20",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 40",
+      "description": "Application of provisions of bonus to establishments in public sector in certain cases"
+    },
+    {
+      "old_section": "Section 32 and 1(3)(b)",
+      "new_code": "The Code on Wages, 2019",
+      "new_section": "Section 41",
+      "description": "Non-applicability of provisions of bonus"
+    }
+  ],
+  "Employees' Provident Funds and Miscellaneous Provisions Act, 1952": [
+    {
+      "old_section": "Section 2(a)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(3)",
+      "description": "Appropriate Government"
+    },
+    {
+      "old_section": "Section 2(aa)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(5)",
+      "description": "Authorised Officer"
+    },
+    {
+      "old_section": "Section 2(c)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(21)",
+      "description": "Contribution"
+    },
+    {
+      "old_section": "Section 2(f)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(26)",
+      "description": "Employee"
+    },
+    {
+      "old_section": "Section 2(e)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(27)",
+      "description": "Employer"
+    },
+    {
+      "old_section": "Section 2(ff)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(31)",
+      "description": "Exempted employee"
+    },
+    {
+      "old_section": "Section 2(g)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(32)",
+      "description": "Factory"
+    },
+    {
+      "old_section": "Section 2(ia)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(38)",
+      "description": "Insurance Fund"
+    },
+    {
+      "old_section": "Section 2(ib)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(40)",
+      "description": "Insurance Scheme"
+    },
+    {
+      "old_section": "Section 2(ic)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(42)",
+      "description": "Manufacturing process"
+    },
+    {
+      "old_section": "Section 2(k)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(52)",
+      "description": "Occupier"
+    },
+    {
+      "old_section": "Section 2(ka)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(57)",
+      "description": "Pension Fund"
+    },
+    {
+      "old_section": "Section 2(kb)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(58)",
+      "description": "Pension Scheme"
+    },
+    {
+      "old_section": "Section 2(kc)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(65)",
+      "description": "Prescribed"
+    },
+    {
+      "old_section": "Section 2(kd)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(68)",
+      "description": "Recovery Officer"
+    },
+    {
+      "old_section": "Section 2(ll)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(82)",
+      "description": "Superannuation"
+    },
+    {
+      "old_section": "Section 2(m)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(84)",
+      "description": "Tribunal"
+    },
+    {
+      "old_section": "Section 2(b)",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 2(88)",
+      "description": "Wages"
+    },
+    {
+      "old_section": "Section 5D",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 14",
+      "description": "Appointment of officers of Central Board"
+    },
+    {
+      "old_section": "Section 5",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 15",
+      "description": "Schemes"
+    },
+    {
+      "old_section": "Section 6",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 16",
+      "description": "Funds"
+    },
+    {
+      "old_section": "Section 7-I",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 23",
+      "description": "Appeal to Tribunal"
+    },
+    {
+      "old_section": "Section 12",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 124",
+      "description": "Employer not to reduce wages, etc."
+    },
+    {
+      "old_section": "Section 8",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 129",
+      "description": "Recovery of amount due"
+    },
+    {
+      "old_section": "Section 8D",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 130",
+      "description": "Validity of certificate and amendment thereof"
+    },
+    {
+      "old_section": "Section 8F",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 131",
+      "description": "Other modes of recovery"
+    },
+    {
+      "old_section": "Section 8G",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 132",
+      "description": "Application of certain provisions of Income-tax Act"
+    },
+    {
+      "old_section": "Section 14",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 133",
+      "description": "Penalty for failure to pay contributions, etc."
+    },
+    {
+      "old_section": "Section 14AA",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 134",
+      "description": "Enhanced punishment in certain cases after previous conviction"
+    },
+    {
+      "old_section": "Section 14A",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 135",
+      "description": "Offences by companies"
+    },
+    {
+      "old_section": "Section 14AC",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 136",
+      "description": "Cognizance of offences"
+    },
+    {
+      "old_section": "Section 17",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 143",
+      "description": "Power to exempt establishment"
+    },
+    {
+      "old_section": "Section 17B",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 145",
+      "description": "Liability in case of transfer of establishment"
+    },
+    {
+      "old_section": "Section 18A",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 146",
+      "description": "Members, officers and staff to be public servants"
+    },
+    {
+      "old_section": "Section 18",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 147",
+      "description": "Protection of action taken in good faith"
+    },
+    {
+      "old_section": "Section 20",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 149",
+      "description": "Power of Central Government to give directions to State Government and Social Security Organisations"
+    },
+    {
+      "old_section": "Section 10",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 151",
+      "description": "Protection against attachment, etc."
+    },
+    {
+      "old_section": "Section 19",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 162",
+      "description": "Delegation of powers"
+    },
+    {
+      "old_section": "Section 22",
+      "new_code": "The Code on Social Security, 2020",
+      "new_section": "Section 163",
+      "description": "Power to remove difficulties"
+    }
+  ]
+}

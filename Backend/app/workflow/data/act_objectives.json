@@ -1,0 +1,38 @@
+{
+  "The Code on Wages, 2019": {
+    "objective": "Consolidates laws relating to wages, bonus, and equal remuneration. Use this for any queries regarding minimum wages, delayed salary payments, unauthorized deductions from pay, overtime calculation, and gender pay gaps.",
+    "trigger_words": ["salary", "wages", "minimum wage", "bonus", "overtime", "equal pay", "deduction", "unpaid salary", "remuneration", "pay cut"]
+  },
+  "THE OCCUPATIONAL SAFETY, HEALTH AND WORKING CONDITIONS CODE, 2020": {
+    "objective": "Regulates health, safety, and working conditions. Use this for queries about workplace accidents, maximum working hours, mandatory leave rules, night shifts for women, hazardous factory conditions, and basic facilities (canteen, washrooms).",
+    "trigger_words": ["safety", "health", "factory", "hazard", "accident", "night shift", "working hours", "annual leave", "canteen", "injury", "working conditions"]
+  },
+  "THE CODE ON SOCIAL SECURITY, 2020": {
+    "objective": "Provides social security nets and financial protection. Use this for queries about Provident Fund (EPF), Employee State Insurance (ESI), maternity leave/benefits, gratuity calculations, and compensation for workplace deaths or permanent disablement.",
+    "trigger_words": ["provident fund", "EPF", "PF", "ESI", "maternity leave", "pregnancy benefit", "gratuity", "pension", "insurance", "compensation", "gig worker"]
+  },
+  "The Industrial Relations Code, 2020": {
+    "objective": "The NEW law governing employer-employee relations. Use this for queries post-2020 regarding trade unions, strikes, lockouts, layoffs, retrenchment (firing), and grievance redressal mechanisms.",
+    "trigger_words": ["trade union", "strike", "lockout", "standing orders", "dispute", "layoff", "retrenchment", "termination", "fired", "grievance committee"]
+  },
+  "THE INDUSTRIAL DISPUTES ACT, 1947": {
+    "objective": "The OLD/Legacy law for industrial disputes. Crucial for past termination cases, wrongful dismissal, 'Section 25F' violations, illegal strikes, and historical retrenchment or layoff rules before the 2020 codes took effect.",
+    "trigger_words": ["industrial dispute", "retrenchment", "Section 25F", "sacked", "terminated without notice", "illegal strike", "labour court", "reinstatement", "back wages"]
+  },
+  "The Sexual Harassment of Women at Workplace Act, 2013": {
+    "objective": "Provides a framework to protect women from sexual harassment at work. Use this for queries involving inappropriate behavior, hostile work environments, filing a POSH complaint, and the duties of an Internal Committee (IC).",
+    "trigger_words": ["sexual harassment", "POSH", "inappropriate touch", "Internal Committee", "IC", "Local Committee", "hostile environment", "redressal"]
+  },
+  "The Child and Adolescent Labour Act, 1986": {
+    "objective": "Prohibits the engagement of children (under 14) in all occupations and regulates adolescents (14-18) in hazardous work. Use this for queries about minors working, child exploitation, or legal working ages.",
+    "trigger_words": ["child labor", "under 14", "minor working", "adolescent", "hazardous occupation for minors", "child exploitation", "working age"]
+  },
+  "The Bonded Labour System Act, 1976": {
+    "objective": "Abolishes forced or bonded labor. Use this for queries where an employee is forced to work to pay off a debt, cannot leave their job due to employer threats, or is working as slave labor without pay.",
+    "trigger_words": ["bonded labor", "forced labor", "debt bondage", "unpaid forced work", "vetti", "advances", "slave labor", "cannot leave job"]
+  },
+  "The Rights Of Person With Disabilities, 2016": {
+    "objective": "Ensures equality, non-discrimination, and reasonable accommodation for disabled persons. Use this for queries about disability-based workplace discrimination, accessibility (e.g., wheelchair ramps), and government job reservations.",
+    "trigger_words": ["disability", "disabled", "wheelchair", "blind", "accessibility", "reasonable accommodation", "discrimination based on disability", "equal opportunity"]
+  }
+}

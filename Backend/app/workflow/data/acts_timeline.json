@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "description": "Temporal routing map for Indian Labour Law Legal Assistant. Use victim_year (year of dispute/incident) to determine which Act or Code applies.",
+    "routing_logic": "If victim_year < enforcement_date of new Code AND old Act was active at that time → use old Act. If victim_year >= enforcement_date → use new Code.",
+    "enforcement_date_all_codes": "2025-11-21"
+  },
+  "temporal_routing_map": [
+    {
+      "new_code": {
+        "name": "The Code on Wages, 2019",
+        "enacted_date": "2019-08-08",
+        "enacted_year": 2019,
+        "enforcement_date": "2025-11-21",
+        "enforcement_year": 2025,
+        "status": "ACTIVE",
+        "apply_if_victim_year": ">=2025"
+      },
+      "subsumed_old_acts": [
+        {
+          "act_name": "Payment of Wages Act, 1936",
+          "enacted_year": 1936,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Minimum Wages Act, 1948",
+          "enacted_year": 1948,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Payment of Bonus Act, 1965",
+          "enacted_year": 1965,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Equal Remuneration Act, 1976",
+          "enacted_year": 1976,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        }
+      ]
+    },
+    {
+      "new_code": {
+        "name": "The Code on Social Security, 2020",
+        "enacted_date": "2020-09-28",
+        "enacted_year": 2020,
+        "enforcement_date": "2025-11-21",
+        "enforcement_year": 2025,
+        "status": "ACTIVE",
+        "apply_if_victim_year": ">=2025"
+      },
+      "subsumed_old_acts": [
+        {
+          "act_name": "Employees' Compensation Act, 1923",
+          "enacted_year": 1923,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Employees' State Insurance Act, 1948",
+          "enacted_year": 1948,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "transitional_note": "Rules and schemes under ESI Act survive for 1 year from enforcement date (until 2026-11-21) to extent not inconsistent with the Code"
+        },
+        {
+          "act_name": "Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+          "enacted_year": 1952,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "transitional_note": "EPF Scheme 1952, EDLI Scheme 1976, EPS 1995, and Tribunal Rules 1997 survive for 1 year from enforcement date (until 2026-11-21) to extent not inconsistent with the Code"
+        },
+        {
+          "act_name": "Employment Exchanges (Compulsory Notification of Vacancies) Act, 1959",
+          "enacted_year": 1959,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Maternity Benefit Act, 1961",
+          "enacted_year": 1961,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Payment of Gratuity Act, 1972",
+          "enacted_year": 1972,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Cine-Workers Welfare Fund Act, 1981",
+          "enacted_year": 1981,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Building and Other Construction Workers' Welfare Cess Act, 1996",
+          "enacted_year": 1996,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Unorganised Workers' Social Security Act, 2008",
+          "enacted_year": 2008,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        }
+      ]
+    },
+    {
+      "new_code": {
+        "name": "The Industrial Relations Code, 2020",
+        "enacted_date": "2020-09-28",
+        "enacted_year": 2020,
+        "enforcement_date": "2025-11-21",
+        "enforcement_year": 2025,
+        "status": "ACTIVE",
+        "apply_if_victim_year": ">=2025",
+        "special_routing_note": "Repeal is phased and notification-driven per provision. Verify specific provision status before routing if victim_year is 2025."
+      },
+      "subsumed_old_acts": [
+        {
+          "act_name": "Trade Unions Act, 1926",
+          "enacted_year": 1926,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Industrial Employment (Standing Orders) Act, 1946",
+          "enacted_year": 1946,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Industrial Disputes Act, 1947",
+          "enacted_year": 1947,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        }
+      ]
+    },
+    {
+      "new_code": {
+        "name": "The Occupational Safety, Health and Working Conditions Code, 2020",
+        "enacted_date": "2020-09-28",
+        "enacted_year": 2020,
+        "enforcement_date": "2025-11-21",
+        "enforcement_year": 2025,
+        "status": "ACTIVE",
+        "apply_if_victim_year": ">=2025"
+      },
+      "subsumed_old_acts": [
+        {
+          "act_name": "Factories Act, 1948",
+          "enacted_year": 1948,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Plantations Labour Act, 1951",
+          "enacted_year": 1951,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Mines Act, 1952",
+          "enacted_year": 1952,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Working Journalists and other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955",
+          "enacted_year": 1955,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "VERIFY_COVERAGE — listed in user input as 'Working Journalists Act, 1955'"
+        },
+        {
+          "act_name": "Working Journalists (Fixation of Rates of Wages) Act, 1958",
+          "enacted_year": 1958,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "MISSING_FROM_USER_LIST — confirmed present in bare act repeal clause; include in routing"
+        },
+        {
+          "act_name": "Motor Transport Workers Act, 1961",
+          "enacted_year": 1961,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Beedi and Cigar Workers (Conditions of Employment) Act, 1966",
+          "enacted_year": 1966,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "MISSING_FROM_USER_LIST — confirmed present in bare act repeal clause; include in routing"
+        },
+        {
+          "act_name": "Contract Labour (Regulation and Abolition) Act, 1970",
+          "enacted_year": 1970,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Sales Promotion Employees (Conditions of Service) Act, 1976",
+          "enacted_year": 1976,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979",
+          "enacted_year": 1979,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024"
+        },
+        {
+          "act_name": "Cine-Workers and Cinema Theatre Workers (Regulation of Employment) Act, 1981",
+          "enacted_year": 1981,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "VERIFY_COVERAGE — user listed as 'Cine Workers Act, 1981'; distinct from Cine-Workers Welfare Fund Act, 1981 (under Social Security Code)"
+        },
+        {
+          "act_name": "Dock Workers (Safety, Health and Welfare) Act, 1986",
+          "enacted_year": 1986,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "MISSING_FROM_USER_LIST — confirmed present in bare act repeal clause; include in routing"
+        },
+        {
+          "act_name": "Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act, 1996",
+          "enacted_year": 1996,
+          "repealed_date": "2025-11-21",
+          "status": "REPEALED",
+          "apply_if_victim_year": "<=2024",
+          "flag": "VERIFY_COVERAGE — distinct from Building and Other Construction Workers' Welfare Cess Act, 1996 (under Social Security Code)"
+        }
+      ]
+    }
+  ],
+  "routing_decision_table": [
+    {
+      "victim_year_range": "Before 1923",
+      "note": "No central labour legislation. Common law and contract law apply."
+    },
+    {
+      "victim_year_range": "1923–2024",
+      "note": "Apply the specific old Act that was in force at the time of the incident. Use enacted_year of each subsumed_old_act to confirm it was active. Past liabilities are preserved under Section 6 of General Clauses Act, 1897."
+    },
+    {
+      "victim_year_range": "2025-01-01 to 2025-11-20",
+      "note": "Old Acts still in force. New Codes enacted but NOT yet enforced. Apply old Acts."
+    },
+    {
+      "victim_year_range": "2025-11-21 onwards",
+      "note": "New Labour Codes fully enforced. Apply the relevant new Code. For EPF/ESI scheme-level matters, transitional schemes survive until 2026-11-21."
+    },
+    {
+      "victim_year_range": "2025-11-21 to 2026-11-20",
+      "note": "SPECIAL ZONE for Social Security Code: EPF Scheme 1952, EDLI Scheme 1976, EPS 1995, Tribunal Rules 1997, and ESI Rules/Schemes remain valid transitionally. Route to Code on Social Security 2020 but flag transitional scheme applicability."
+    }
+  ]
+}
